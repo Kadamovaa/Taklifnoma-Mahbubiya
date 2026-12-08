@@ -2,76 +2,75 @@
 <html lang="uz">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Taklifnoma</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mahbuba — Qizlar bazmi</title>
+<link href="https://googleapis.com" rel="stylesheet">
 <style>
-body {
-  margin: 0;
-  background: #4b0715;
-  color: #e8c77b;
-  font-family: Georgia, serif;
-  text-align: center;
-}
-.page {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  box-sizing: border-box;
-  padding: 30px;
-}
-#second, #third { display: none; }
-.seal {
-  width: 130px;
-  height: 130px;
-  border: 3px solid #e8c77b;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  font-size: 65px;
-  cursor: pointer;
-  box-shadow: 0 0 20px #d9ad59;
-}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Montserrat',sans-serif;background:#f7ece7;color:#3a2e32;min-height:100vh;display:flex;justify-content:center;align-items:center;padding:16px}
+#env{position:fixed;inset:0;background:#f3e3dc;display:flex;justify-content:center;align-items:center;z-index:10;padding:20px;transition:.7s}
+#env.hide{opacity:0;visibility:hidden;pointer-events:none}
+.box,.card{background:#fff;border:1px solid #d8b98a;border-radius:24px;padding:34px 22px;max-width:410px;width:100%;text-align:center;box-shadow:0 15px 40px rgba(130,65,75,.12)}
+.tag{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#b88a4d;font-weight:600;margin-bottom:8px}
+h2{font-family:'Cormorant Garamond',serif;font-size:25px;margin-bottom:14px}
+.seal{width:80px;height:80px;border-radius:50%;background:linear-gradient(135deg,#d4af7a,#a8783a);border:3px solid #fff;color:#fff;font-family:'Great Vibes',cursive;font-size:38px;cursor:pointer;margin:10px 0}
+.hint{font-size:12px;color:#7a6a6f}
+.txt{font-family:'Cormorant Garamond',serif;font-size:19px;color:#6d5d62;line-height:1.45;margin-bottom:14px}
+h1{font-family:'Great Vibes',cursive;font-size:54px;color:#8e4a55;line-height:1.1}
+.badge{display:inline-block;margin:8px 0 20px;padding:5px 18px;border-top:1px solid #c59b5f;border-bottom:1px solid #c59b5f;font-size:12px;letter-spacing:3px;color:#b88a4d;font-weight:600}
+.info{background:#fbf7f4;border-radius:14px;padding:12px;margin-bottom:10px}
+.info small{display:block;font-size:10px;letter-spacing:2px;color:#b88a4d;text-transform:uppercase}
+.info b{font-family:'Cormorant Garamond',serif;font-size:21px}
+.timer{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:16px 0 22px}
+.t{background:#fbf7f4;border:1px solid #e6d2b5;border-radius:12px;padding:10px 4px}
+.t b{display:block;font-family:'Cormorant Garamond',serif;font-size:26px;color:#8e4a55}
+.t span{font-size:10px;color:#7a6a6f;text-transform:uppercase}
+.btn{display:block;padding:13px;border-radius:12px;text-decoration:none;font-size:13px;font-weight:600;margin-bottom:10px}
+.p{background:#8e4a55;color:#fff}
+.o{border:1px solid #8e4a55;color:#8e4a55}
+.sign{margin-top:14px;font-size:13px;font-weight:600;color:#b88a4d}
 </style>
 </head>
 <body>
-
-<section class="page" id="first">
-  <p>YOU ARE INVITED</p>
-  <div class="seal" onclick="openPage()">M</div>
-  <p>TO OUR SPECIAL DAY</p>
-</section>
-
-<section class="page" id="second">
-  <h1>Taklifnoma</h1>
-  <p>Sizni quvonchli kunimizga taklif qilamiz</p>
-  <p>Bizning baxtimizga sherik bo‘ling!</p>
-  <p>↑ Yuqoriga suring ↑</p>
-</section>
-
-<section class="page" id="third">
-  <h1>Marhamat!</h1>
-  <p>Sana: 12.12.2026</p>
-  <p>Vaqt: 18:00</p>
-  <p>Hurmat bilan, Kenjaevlar oilasi</p>
-</section>
-
+<div id="env">
+  <div class="box">
+    <div class="tag">Taklifnoma</div>
+    <h2>Aziz va qadrli mehmonimiz</h2>
+    <button class="seal" onclick="document.getElementById('env').classList.add('hide')">M</button>
+    <div class="hint">Ochish uchun bosing</div>
+  </div>
+</div>
+<main class="card">
+  <div class="tag">Taklifnoma</div>
+  <h2>Aziz va qadrli mehmonimiz!</h2>
+  <p class="txt">Sizni qizimizning qizlar bazmiga bagʻishlangan tantanali oqshomimizga lutfan taklif etamiz</p>
+  <h1>Mahbuba</h1>
+  <div class="badge">QIZLAR BAZMI</div>
+  <div class="info"><small>Sanasi va vaqti</small><b>12.12.2026 • Soat 18:00 da</b></div>
+  <div class="info"><small>Manzil</small><b>«Asr» toʻyxonasi</b></div>
+  <div class="tag" style="margin-top:18px">Bazmgacha qoldi</div>
+  <div class="timer">
+    <div class="t"><b id="d">00</b><span>Kun</span></div>
+    <div class="t"><b id="h">00</b><span>Soat</span></div>
+    <div class="t"><b id="m">00</b><span>Daqiqa</span></div>
+    <div class="t"><b id="s">00</b><span>Soniya</span></div>
+  </div>
+  <a class="btn p" href="https://google.com" target="_blank">📍 Xaritada ochish</a>
+  <a class="btn o" href="https://google.com" target="_blank">📅 Kalendarga qoʻshish</a>
+  <p class="txt" style="margin:10px 0 0">Sizni intiqlik bilan kutamiz!</p>
+  <p class="sign">Hurmat bilan, Kenjayevlar oilasi</p>
+  </main>
 <script>
-function openPage() {
-  document.getElementById('first').style.display='none';
-  document.getElementById('second').style.display='flex';
-}
-let startY = 0;
-document.addEventListener('touchstart', e => {
-  startY = e.touches[0].clientY;
-});
-document.addEventListener('touchend', e => {
-  if (startY - e.changedTouches[0].clientY > 50) {
-    document.getElementById('second').style.display='none';
-    document.getElementById('third').style.display='flex';
-  }
-});
+const t=new Date('2026-12-12T18:00:00+05:00').getTime();
+setInterval(()=>{
+  const x=Math.max(0,t-Date.now());
+  d.textContent=String(Math.floor(x/864e5)).padStart(2,'0');
+  h.textContent=String(Math.floor(x%864e5/36e5)).padStart(2,'0');
+  m.textContent=String(Math.floor(x%36e5/6e4)).padStart(2,'0');
+  s.textContent=String(Math.floor(x%6e4/1e3)).padStart(2,'0');
+},1000);
 </script>
 </body>
 </html>
+ 
+
