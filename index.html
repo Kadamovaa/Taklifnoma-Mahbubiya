@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Taklifnoma</title>
+<style>
+body {
+  margin: 0;
+  background: #4b0715;
+  color: #e8c77b;
+  font-family: Georgia, serif;
+  text-align: center;
+}
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  padding: 30px;
+}
+#second, #third { display: none; }
+.seal {
+  width: 130px;
+  height: 130px;
+  border: 3px solid #e8c77b;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 65px;
+  cursor: pointer;
+  box-shadow: 0 0 20px #d9ad59;
+}
+</style>
+</head>
+<body>
+
+<section class="page" id="first">
+  <p>YOU ARE INVITED</p>
+  <div class="seal" onclick="openPage()">M</div>
+  <p>TO OUR SPECIAL DAY</p>
+</section>
+
+<section class="page" id="second">
+  <h1>Taklifnoma</h1>
+  <p>Sizni quvonchli kunimizga taklif qilamiz</p>
+  <p>Bizning baxtimizga sherik bo‘ling!</p>
+  <p>↑ Yuqoriga suring ↑</p>
+</section>
+
+<section class="page" id="third">
+  <h1>Marhamat!</h1>
+  <p>Sana: 12.12.2026</p>
+  <p>Vaqt: 18:00</p>
+  <p>Hurmat bilan, Kenjaevlar oilasi</p>
+</section>
+
+<script>
+function openPage() {
+  document.getElementById('first').style.display='none';
+  document.getElementById('second').style.display='flex';
+}
+let startY = 0;
+document.addEventListener('touchstart', e => {
+  startY = e.touches[0].clientY;
+});
+document.addEventListener('touchend', e => {
+  if (startY - e.changedTouches[0].clientY > 50) {
+    document.getElementById('second').style.display='none';
+    document.getElementById('third').style.display='flex';
+  }
+});
+</script>
+</body>
+</html>
